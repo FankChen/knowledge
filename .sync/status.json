@@ -2,10 +2,13 @@
   "updated": "2026-12-08",
   "local": "validated_24_cards",
   "git": "committed_locally",
-  "github": "upload_in_progress",
+  "github": "synced",
   "github_repository": "FankChen/knowledge",
   "notion": "28_content_pages_synced_and_read_back",
   "sync_mode": "on_demand_not_background",
   "github_visibility": "public",
-  "visibility_authorization": "User explicitly approved Public on 2026-12-08"
+  "visibility_authorization": "User explicitly approved Public on 2026-12-08",
+  "verified_content_commit": "f9fa39cb0eaf8c4a0c60503f03ceceb0ad56d04c",
+  "verified_file_count": 43,
+  "verification": "All tracked file blob hashes match GitHub"
 }
