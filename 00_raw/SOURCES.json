@@ -1,0 +1,20 @@
+[
+  {
+    "id": "S01",
+    "title": "长沙具身智能产业子公司投资建设方案",
+    "date": "2026-12",
+    "snapshot": "00_raw/S01_脱敏节选_v1.md",
+    "sha256": "f0d15c96c4ca3e08321b1ca1ddac662905eb78366b324a83726ea7cacca3d70c",
+    "kind": "脱敏节选与明确标注的归纳",
+    "read_only": true
+  },
+  {
+    "id": "S02",
+    "title": "COO谈话口述摘要",
+    "date": "谈话日期待确认",
+    "snapshot": "00_raw/S02_口述摘要_脱敏_v1.md",
+    "sha256": "ad525f34d2cfbf257cb4327aa4d15c419795a60087c9756113f1108b57f5940c",
+    "kind": "机器转写衍生摘要",
+    "read_only": true
+  }
+]

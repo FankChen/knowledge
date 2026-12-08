@@ -1,0 +1,15 @@
+# Private local linkage and temporary exports
+.local/
+.sync/incoming/
+.sync/conflicts/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.m4a
+*.mp3
+*.mp4
+*.pdf
+*.docx
+*.xlsx

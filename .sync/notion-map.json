@@ -1,0 +1,224 @@
+{
+  "root_id": "430dd2d5-48cc-81ae-8eba-cff3a5015ee8",
+  "pages": {
+    "40_judgments/J004_数据回流是否受到客户约束.md": {
+      "page_id": "430dd2d5-48cc-8106-8a04-d4cc1fe1d84a",
+      "url": "https://app.notion.com/p/430dd2d548cc81068a04d4cc1fe1d84a?pvs=204",
+      "local_hash": "b785f09af8bd3a16952cff971fdf20e24cd6061475782df7a113c3c7581a52cc",
+      "remote_hash": "604a8482a3c6e126f9230943eec8cee8e1e6f9b084d520a296795d2b8b250681",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M008_政策可依权限可及对等可考.md": {
+      "page_id": "430dd2d5-48cc-8107-b671-d95c392854ac",
+      "url": "https://app.notion.com/p/430dd2d548cc8107b671d95c392854ac?pvs=204",
+      "local_hash": "caa358726244de9e82805dd4ac273cca10815f97eec8db5a859edcb353100a7d",
+      "remote_hash": "cca55ef23b75c0dc4587c92493ba3d5f285ec32fdb785c30f598bc8e6f81a974",
+      "checked_at": "2026-12-08"
+    },
+    "20_facts/F003_湖南产业目标的二手政策引用.md": {
+      "page_id": "430dd2d5-48cc-8111-adfb-d05cb9a7135a",
+      "url": "https://app.notion.com/p/430dd2d548cc8111adfbd05cb9a7135a?pvs=204",
+      "local_hash": "26589b90cc9bcedfd9932da2ad144c21554f75395e7eee7c6ebae1942f0ea50a",
+      "remote_hash": "65dd0f4c1c18b0772af32ffadb83fc3e94d2dfafed847d81bfc6920e9490f2d3",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M001_选择机会时，同时看当前结果和后续积累.md": {
+      "page_id": "430dd2d5-48cc-8123-85e6-f1a5f6cdce93",
+      "url": "https://app.notion.com/p/430dd2d548cc812385e6f1a5f6cdce93?pvs=204",
+      "local_hash": "0d125b13f1450700c196d4f1ec256d16a3dc3ada4f9396320ab3ef49382089ac",
+      "remote_hash": "ae70837d40cb6835ad3a743c45262ceed76735d0a8712b85c6310b0696d25645",
+      "checked_at": "2026-12-08"
+    },
+    "20_facts/F004_规划客户和支持诉求的状态边界.md": {
+      "page_id": "430dd2d5-48cc-8123-96cd-eb957b92cd00",
+      "url": "https://app.notion.com/p/430dd2d548cc812396cdeb957b92cd00?pvs=204",
+      "local_hash": "cea298b75f09b1fe5d415a3aac220e6b729b1b39d6bf71be06848a1623372083",
+      "remote_hash": "5eb899797cbad9a5b6a2aeb1e3ebd223d6f45a2513ed3321baf3d3a493f3d7da",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M002_先找整体流程的瓶颈，再评价局部提效.md": {
+      "page_id": "430dd2d5-48cc-8124-985b-ebd15ead7cae",
+      "url": "https://app.notion.com/p/430dd2d548cc8124985bebd15ead7cae?pvs=204",
+      "local_hash": "91c4d6107b4d6b1f1f62ce3ede84ec9373998654f5a9cd35e0eb86207220d264",
+      "remote_hash": "184136c95f9e20fdeaee23b3001b406deda10209d2e2841f393acc95d2a3a594",
+      "checked_at": "2026-12-08"
+    },
+    "00_raw/S01_脱敏节选_v1.md": {
+      "page_id": "430dd2d5-48cc-8158-9160-f6ffbfdbe145",
+      "url": "https://app.notion.com/p/430dd2d548cc81589160f6ffbfdbe145?pvs=204",
+      "local_hash": "f0d15c96c4ca3e08321b1ca1ddac662905eb78366b324a83726ea7cacca3d70c",
+      "remote_hash": "2861a176c4a300ff470eae299453e6420685b420607f83130ab54d8402d6c575",
+      "checked_at": "2026-12-08"
+    },
+    "20_facts/F001_手套与UMI价格成本的测算口径.md": {
+      "page_id": "430dd2d5-48cc-8162-8b1b-ed7cbc0dd935",
+      "url": "https://app.notion.com/p/430dd2d548cc81628b1bed7cbc0dd935?pvs=204",
+      "local_hash": "9a5ac1b816a6c8d6d154f5d84c8ab8a7077e4980624b3ada085e9c2a773fc6db",
+      "remote_hash": "361f9664388ba473fce4200340a8c47f235a1cac0d157d8e499935228e43fb2d",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C004_三层数据金字塔及统计口径.md": {
+      "page_id": "430dd2d5-48cc-8163-aa70-cea434034983",
+      "url": "https://app.notion.com/p/430dd2d548cc8163aa70cea434034983?pvs=204",
+      "local_hash": "62b143364cf61b8fe20f09b00b5e12c9d9e5045c681ac4697efceb39e957bee0",
+      "remote_hash": "d5f628b4a58a380b36c4109bb06469e9bc8ff49d039477f1b75f5f960301cb16",
+      "checked_at": "2026-12-08"
+    },
+    "WORKFLOW.md": {
+      "page_id": "430dd2d5-48cc-8168-bcbd-efdcea0c1d39",
+      "url": "https://app.notion.com/p/430dd2d548cc8168bcbdefdcea0c1d39?pvs=204",
+      "local_hash": "88ccfcdaeb1a5242efd4e1893773e4c37d5921ae2333eef7355af12a13544184",
+      "remote_hash": "fa98609bd5074e3f54848000103bdaeaf39e65cc0bfc95c6b209fb3cd1592193",
+      "checked_at": "2026-12-08"
+    },
+    "SYNC.md": {
+      "page_id": "430dd2d5-48cc-8179-b692-eec59d264eb9",
+      "url": "https://app.notion.com/p/430dd2d548cc8179b692eec59d264eb9?pvs=204",
+      "local_hash": "8e339a5a50b0b849f34046fa2ff563223899d7aca120e6197d327be45df71608",
+      "remote_hash": "b61b28276ebe8696c2cec5d86c675f03377fedc49bda85ffa03cb77f92a8c389",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M006_先验证一小段，再把稳定部分做成可复用工具.md": {
+      "page_id": "430dd2d5-48cc-817e-b3e3-e3395153378f",
+      "url": "https://app.notion.com/p/430dd2d548cc817eb3e3e3395153378f?pvs=204",
+      "local_hash": "ca3e4d43ece3bff53aae7c2243cf1d4d3a30ca5c3e823a53815c3320f7043137",
+      "remote_hash": "14d21999a3216e072761fc74fdb263e287f0890ac53273d0e137dfe75bf4f4db",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M010_三年经营测算的结构与假设表.md": {
+      "page_id": "430dd2d5-48cc-817f-9981-c2c0c6137b84",
+      "url": "https://app.notion.com/p/430dd2d548cc817f9981c2c0c6137b84?pvs=204",
+      "local_hash": "9731fb33b1d4c8894894710db7e731d1dde96a048cfe75ebdca57a98a3959c54",
+      "remote_hash": "dfbe2198b7a74e3a7b3424f64c77ecbfeed873e9530aa2fe63d0efb202351cac",
+      "checked_at": "2026-12-08"
+    },
+    "40_judgments/J003_手套降本与销量假设是否相互依赖.md": {
+      "page_id": "430dd2d5-48cc-8184-99cc-e72f1699642c",
+      "url": "https://app.notion.com/p/430dd2d548cc818499cce72f1699642c?pvs=204",
+      "local_hash": "ada94655c65c8d1dcab8973e9bfa0e3c0dbb9a25ec74d0eb3fcbde52ef806dde",
+      "remote_hash": "7df2fce1841af03d58b14b8cd6fa9a17aebe85d18bc47902ec7ec6b40529ae98",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C005_数采方式比较应分开维度.md": {
+      "page_id": "430dd2d5-48cc-818e-b10b-f0f878aef0b0",
+      "url": "https://app.notion.com/p/430dd2d548cc818eb10bf0f878aef0b0?pvs=204",
+      "local_hash": "783b747440a615b0a180ca03da91e955c6d04d1c47cb48d050eb202faf22c245",
+      "remote_hash": "3b2985f0f6a0303661e2ef2598e52b81e2cb7632d2756a348f8a07069994f68d",
+      "checked_at": "2026-12-08"
+    },
+    "20_facts/F002_三层数据比例不是精确构成.md": {
+      "page_id": "430dd2d5-48cc-81a4-baa3-e5d25205accb",
+      "url": "https://app.notion.com/p/430dd2d548cc81a4baa3e5d25205accb?pvs=204",
+      "local_hash": "39daa481dbf27fa0633cd3931849dc31e2eda93be3d33286408ad2abc4d95c3a",
+      "remote_hash": "e9a26062c36977421a4c329dee02b5bd06d32eca5eae7462b31c675a35d3bbd9",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C002_EGO与第一视角采集.md": {
+      "page_id": "430dd2d5-48cc-81a6-858b-d8888d2e9fa0",
+      "url": "https://app.notion.com/p/430dd2d548cc81a6858bd8888d2e9fa0?pvs=204",
+      "local_hash": "8087d9b2af616ac41bbaa1d8791709f5f7d196484bcc39075b632e1271523be1",
+      "remote_hash": "11e394da04008ae23e7abae54233ce1b31084d0c059fe87726dd7977d41b24ba",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M007_科技企业地方落地方案十章模板.md": {
+      "page_id": "430dd2d5-48cc-81a9-91fb-f100b0c6b2a1",
+      "url": "https://app.notion.com/p/430dd2d548cc81a991fbf100b0c6b2a1?pvs=204",
+      "local_hash": "1f38fa97d09cfb72d73b8efced7cc1d8e798b8903a4e8146378bb5495b68cdd1",
+      "remote_hash": "5a388593f9f40fc6bf1662108057dc122500974a0f4e4484c191a4d056d5d35e",
+      "checked_at": "2026-12-08"
+    },
+    "40_judgments/J001_政府牵线是否形成需求依赖.md": {
+      "page_id": "430dd2d5-48cc-81ac-82a4-d77430897519",
+      "url": "https://app.notion.com/p/430dd2d548cc81ac82a4d77430897519?pvs=204",
+      "local_hash": "d277d1e00462fc7284678521bda39953e462fbfd74f2912542980cc20da8a150",
+      "remote_hash": "f98e40a8c52b1a3d44c06bc2f18704abbbe6e5bb9846ea863a432d78ebcbc537",
+      "checked_at": "2026-12-08"
+    },
+    "00_raw/S02_口述摘要_脱敏_v1.md": {
+      "page_id": "430dd2d5-48cc-81ae-b0da-cba0e79f19ff",
+      "url": "https://app.notion.com/p/430dd2d548cc81aeb0dacba0e79f19ff?pvs=204",
+      "local_hash": "ad525f34d2cfbf257cb4327aa4d15c419795a60087c9756113f1108b57f5940c",
+      "remote_hash": "88e40d4c10de58e769c0d478076bc6920d9390e3df73ab55412c8c78bf308e8c",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M009_牵线调研试点订单四步推进.md": {
+      "page_id": "430dd2d5-48cc-81af-95c4-ed51aa5c0f49",
+      "url": "https://app.notion.com/p/430dd2d548cc81af95c4ed51aa5c0f49?pvs=204",
+      "local_hash": "79ef744e212f04cf7dcfad2f1d42cbd3cb66d3fcdc6deb29fd47a556c291c125",
+      "remote_hash": "beb193b561bc3b55f4d31b61631a09ccb519f1757fd375b1f5a75f57d093bf44",
+      "checked_at": "2026-12-08"
+    },
+    "40_judgments/J002_UMI开源是否带来价格压力.md": {
+      "page_id": "430dd2d5-48cc-81ba-ba8b-dce89d7367ba",
+      "url": "https://app.notion.com/p/430dd2d548cc81baba8bdce89d7367ba?pvs=204",
+      "local_hash": "de2cd6ce619b0d7fe6950fa446dbdec42281f184f3ae4a913def868f467d2604",
+      "remote_hash": "7e1df5c13192e0c6bc1ff78a9f174046da03ed8e7c46d8d2a950ae3b9224d77f",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C003_VLA与世界模型的区别.md": {
+      "page_id": "430dd2d5-48cc-81c9-b126-f92eb843d346",
+      "url": "https://app.notion.com/p/430dd2d548cc81c9b126f92eb843d346?pvs=204",
+      "local_hash": "a383923f5fe97f459302d886ce8dd12267834ee3a7f6c6de171b58264bd97b1d",
+      "remote_hash": "afca5c8877c9ab18948dd6e1d3577c9892bb5172ecc108f5adf05c2849785c34",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M003_把模糊需求翻译成别人可以接手的任务.md": {
+      "page_id": "430dd2d5-48cc-81d5-b01d-f8399361bc4d",
+      "url": "https://app.notion.com/p/430dd2d548cc81d5b01df8399361bc4d?pvs=204",
+      "local_hash": "af2716494377249929b35b588cf52d85ec72b4bf1d06ff6659bd95d90d28e693",
+      "remote_hash": "f7e9dab3f8b03bc91a45803650ab60a277fc5b769d1449387222991fbd513ef4",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C001_UMI与手持夹爪采集.md": {
+      "page_id": "430dd2d5-48cc-81e3-8ca8-e0576c5dce74",
+      "url": "https://app.notion.com/p/430dd2d548cc81e38ca8e0576c5dce74?pvs=204",
+      "local_hash": "6699ac56e4b7765700e314dd0129092e1f7dc8b5cc2af26d6df1ee2f0d622716",
+      "remote_hash": "4d385d6e52300fcfe1875e5cb2a5e283badfed5c50bca87b9f98c5d4fe7fb517",
+      "checked_at": "2026-12-08"
+    },
+    "10_concepts/C006_标准作业包与定制项目.md": {
+      "page_id": "430dd2d5-48cc-81f4-958e-e780f217e256",
+      "url": "https://app.notion.com/p/430dd2d548cc81f4958ee780f217e256?pvs=204",
+      "local_hash": "bf6e18ad05c83e2c44e4a9bccef2cb847434fc26e1c7a67eca5bc0a8c5defe8d",
+      "remote_hash": "e7536060483e40352597000910f18f6abd768b4d8ffd1be54c2b049e7463f46c",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M005_根据具体失败调整方法，并检查是否复发.md": {
+      "page_id": "430dd2d5-48cc-81fb-ab73-f578512f3643",
+      "url": "https://app.notion.com/p/430dd2d548cc81fbab73f578512f3643?pvs=204",
+      "local_hash": "43c8935af1fe622092b0bd4ff81e92f6b20a58d981417e2cb1fb9d032e9aa69f",
+      "remote_hash": "856231f23e3300b9f7f1f130208b1d602ae3100daf2dc913aa49c975398d37aa",
+      "checked_at": "2026-12-08"
+    },
+    "30_methods/M004_衡量投入时，追踪它最终转化成了什么.md": {
+      "page_id": "430dd2d5-48cc-81fc-bd06-dbb5f6518212",
+      "url": "https://app.notion.com/p/430dd2d548cc81fcbd06dbb5f6518212?pvs=204",
+      "local_hash": "d8ca7846b4605db862fc7a140fa51d7625b276e0d9ba925418bc399ae6823e73",
+      "remote_hash": "476eb16fd94d2eb2f627c71e7e184cdefef76b5a3353b5beb1c2f342c9b3a1ea",
+      "checked_at": "2026-12-08"
+    }
+  },
+  "categories": {
+    "00_raw": {
+      "page_id": "430dd2d5-48cc-8162-8b60-c85f7cac8ffe",
+      "url": "https://app.notion.com/p/430dd2d548cc81628b60c85f7cac8ffe?pvs=204"
+    },
+    "10_concepts": {
+      "page_id": "430dd2d5-48cc-816d-a2b1-d8aa0fe43f36",
+      "url": "https://app.notion.com/p/430dd2d548cc816da2b1d8aa0fe43f36?pvs=204"
+    },
+    "20_facts": {
+      "page_id": "430dd2d5-48cc-8177-9977-db6e01acb0bd",
+      "url": "https://app.notion.com/p/430dd2d548cc81779977db6e01acb0bd?pvs=204"
+    },
+    "30_methods": {
+      "page_id": "430dd2d5-48cc-81e4-885d-ef3821030b1e",
+      "url": "https://app.notion.com/p/430dd2d548cc81e4885def3821030b1e?pvs=204"
+    },
+    "40_judgments": {
+      "page_id": "430dd2d5-48cc-8166-ae42-d2e924aac8b8",
+      "url": "https://app.notion.com/p/430dd2d548cc8166ae42d2e924aac8b8?pvs=204"
+    }
+  },
+  "root_url": "https://www.notion.so/430dd2d548cc81ae8ebacff3a5015ee8"
+}
